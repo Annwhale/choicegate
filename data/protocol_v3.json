@@ -1,0 +1,169 @@
+{
+  "date_utc": "2026-11-10T14:39:17.152606+00:00",
+  "status": "fixed_before_new_policy_results; not registered externally",
+  "objective": "Test the decision-query mechanism, robustness to non-invertible observation sets, and exact shared-population inference using existing observations.",
+  "input_baseline": "Frozen 184-case fixed benchmark suite",
+  "no_policy_tuning_after_results": true,
+  "policies": [
+    "chronological",
+    "widest",
+    "random",
+    "endpoint_width",
+    "decision_full",
+    "decision_no_worst",
+    "decision_no_mean",
+    "decision_mean_only",
+    "answer_entropy",
+    "path_information_gain",
+    "path_mass_decision"
+  ],
+  "ablations": {
+    "decision_no_worst": "remove worst unresolved-count component",
+    "decision_no_mean": "remove mean unresolved-count component",
+    "decision_mean_only": "remove worst count and width components; deterministic tuple tie remains"
+  },
+  "baseline_boundary": "answer_entropy balances distinct feasible answer values, not posterior hypothesis mass; do not call it the HEC algorithm; path_information_gain uses uniform feasible count-event path mass; path_mass_decision weights branch unresolved counts by this mass. These explicit-prior baselines are not HEC and carry no fish-behaviour probability claim.",
+  "query_budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "synthetic": {
+    "seeds": [
+      2026111001,
+      2026111002,
+      2026111003
+    ],
+    "cases_per_seed_regime": 8,
+    "regimes": [
+      {
+        "name": "two_region_quantized",
+        "regions": 2,
+        "population_cap": 4,
+        "steps": 6,
+        "event_cap": 2,
+        "observation": "quantized2",
+        "shared_population": false
+      },
+      {
+        "name": "two_region_asymmetric",
+        "regions": 2,
+        "population_cap": 4,
+        "steps": 6,
+        "event_cap": 2,
+        "observation": "asymmetric3",
+        "shared_population": false
+      },
+      {
+        "name": "four_region_quantized",
+        "regions": 4,
+        "population_cap": 6,
+        "steps": 6,
+        "event_cap": 2,
+        "observation": "quantized2",
+        "shared_population": true
+      },
+      {
+        "name": "four_region_asymmetric",
+        "regions": 4,
+        "population_cap": 6,
+        "steps": 6,
+        "event_cap": 2,
+        "observation": "asymmetric3",
+        "shared_population": true
+      },
+      {
+        "name": "four_region_long",
+        "regions": 4,
+        "population_cap": 6,
+        "steps": 8,
+        "event_cap": 2,
+        "observation": "quantized2",
+        "shared_population": true
+      },
+      {
+        "name": "four_region_variable_time",
+        "regions": 4,
+        "population_cap": 8,
+        "steps": 6,
+        "event_cap": 2,
+        "observation": "quantized2",
+        "shared_population": true,
+        "time_deltas": [
+          0.5,
+          1.0,
+          2.0,
+          0.5,
+          1.0,
+          2.0
+        ]
+      }
+    ]
+  },
+  "public_annotation_replay": {
+    "source_doi": "https://doi.org/10.5281/zenodo.7322821",
+    "all_sources": true,
+    "sources": 5,
+    "cases_per_source": 8,
+    "block_length_frames": 31,
+    "sample_stride_frames": 5,
+    "steps": 6,
+    "start_rule": "eight equally spaced nonoverlapping blocks from first to last valid start, selected without viewing policy outcomes",
+    "regions": "four image quadrants from normalized annotation-box centres",
+    "target_regions": [
+      0,
+      1
+    ],
+    "observation": "quantized2",
+    "shared_total_bounds": "coarsened total visible label count, same interval interface for every policy",
+    "population_caps_from_official_catalogue": {
+      "Koi": 9,
+      "Pigs": 26,
+      "Pigeons_29033": 28,
+      "Pigeons_4927": 17,
+      "Pigeons_8234": 16
+    },
+    "time_unit": "frame index; occupancy in label-frames",
+    "endpoint": "sampled annotation-membership changes, includes visibility/track starts and ends; not physical bait entrances",
+    "h1_h2": "temporal halves, not independent annotators",
+    "source_count_is_independence_unit": true,
+    "event_semantics": "snapshot: per-region exits <= previous count, entrances <= next count; counts and changes refer to annotated IDs only",
+    "reference_total_frames": 2379,
+    "reference_total_rows": 20490
+  },
+  "primary_metrics": [
+    "certified endpoint-label count by endpoint at equal budget",
+    "additional labels since budget zero",
+    "paired wins ties losses on total and individual endpoints",
+    "true-contrast containment",
+    "interval width"
+  ],
+  "secondary_metrics": [
+    "fraction of states with an active worst-ambiguity term",
+    "query choices that differ under ablations",
+    "selection CPU wall time, separately from oracle cost",
+    "coupled versus factorized width on matched initial inputs"
+  ],
+  "validation": [
+    "independent small-case exhaustive enumeration",
+    "all original tests",
+    "truth containment and monotone narrowing",
+    "common query interface and cost",
+    "rebuild portable package in clean directory"
+  ],
+  "retention": "retain every declared case, result, non-favourable comparison and computational error; no replacement by outcome",
+  "stopping_rule": "finish the declared 144 synthetic and 40 annotation-replay cases, validate, and assess evidence.",
+  "empirical_video_role": "reconcile empirical assay records and illustrate bounded-interval inference and active frame review.",
+  "amendment": {
+    "version": 3,
+    "date_utc": "2026-11-10T14:50:48.388686+00:00",
+    "stage": "before first benchmark policy-result execution; only correctness tests have run",
+    "reason": "Apply the same feasibility filter to every policy so queries already logically determined do not consume the annotation budget."
+  },
+  "common_candidate_filter": "Enumerate compatible answer branches for every raw non-singleton scalar; only scalars with at least two compatible answers are eligible, for every policy equally. Inferred singleton values require zero oracle queries. The true scalar is accessed only after selecting an eligible query.",
+  "budget_semantics": "At most B exact answers; record actual queries. If no eligible query remains, retain the unchanged exact endpoint record at later budgets."
+}

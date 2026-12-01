@@ -1,0 +1,337 @@
+comparison_family,group,run_record,window,material,reference,material_source_code,reference_source_code,passage_count,reference_passage_count,paired_difference,material_cells,reference_cells
+material_vs_contemporaneous_fishmeal,1,1,C1,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,35,45,-10,Sheet2!F3,Sheet2!B3
+material_vs_contemporaneous_fishmeal,1,2,C1,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,9,12,-3,Sheet2!F4,Sheet2!B4
+material_vs_contemporaneous_fishmeal,1,3,C1,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,30,12,18,Sheet2!F5,Sheet2!B5
+material_vs_contemporaneous_fishmeal,1,4,C1,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,7,10,-3,Sheet2!F6,Sheet2!B6
+material_vs_contemporaneous_fishmeal,1,1,C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,15,22,-7,Sheet2!G3,Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,16,9,7,Sheet2!G4,Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,26,10,16,Sheet2!G5,Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,5,17,-12,Sheet2!G6,Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,5,42,-37,Sheet2!H3,Sheet2!D3
+material_vs_contemporaneous_fishmeal,1,2,C3,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,8,8,0,Sheet2!H4,Sheet2!D4
+material_vs_contemporaneous_fishmeal,1,3,C3,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,33,7,26,Sheet2!H5,Sheet2!D5
+material_vs_contemporaneous_fishmeal,1,4,C3,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,7,18,-11,Sheet2!H6,Sheet2!D6
+material_vs_contemporaneous_fishmeal,1,1,C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,26,18,8,Sheet2!I3,Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,33,7,26,Sheet2!I4,Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,30,8,22,Sheet2!I5,Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,16,17,-1,Sheet2!I6,Sheet2!E6
+material_vs_contemporaneous_fishmeal,1,1,C1+C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,50,67,-17,Sheet2!F3;Sheet2!G3,Sheet2!B3;Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C1+C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,25,21,4,Sheet2!F4;Sheet2!G4,Sheet2!B4;Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C1+C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,56,22,34,Sheet2!F5;Sheet2!G5,Sheet2!B5;Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C1+C2,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,12,27,-15,Sheet2!F6;Sheet2!G6,Sheet2!B6;Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3+C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,31,60,-29,Sheet2!H3;Sheet2!I3,Sheet2!D3;Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C3+C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,41,15,26,Sheet2!H4;Sheet2!I4,Sheet2!D4;Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C3+C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,63,15,48,Sheet2!H5;Sheet2!I5,Sheet2!D5;Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C3+C4,Nucleotidated brewer's yeast hydrolysate,Fishmeal,YFTD1,Fishmeal,23,35,-12,Sheet2!H6;Sheet2!I6,Sheet2!D6;Sheet2!E6
+material_vs_contemporaneous_fishmeal,1,1,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,20,45,-25,Sheet2!J3,Sheet2!B3
+material_vs_contemporaneous_fishmeal,1,2,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,22,12,10,Sheet2!J4,Sheet2!B4
+material_vs_contemporaneous_fishmeal,1,3,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,31,12,19,Sheet2!J5,Sheet2!B5
+material_vs_contemporaneous_fishmeal,1,4,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,17,10,7,Sheet2!J6,Sheet2!B6
+material_vs_contemporaneous_fishmeal,1,1,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,23,22,1,Sheet2!K3,Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,24,9,15,Sheet2!K4,Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,27,10,17,Sheet2!K5,Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,14,17,-3,Sheet2!K6,Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,20,42,-22,Sheet2!L3,Sheet2!D3
+material_vs_contemporaneous_fishmeal,1,2,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,14,8,6,Sheet2!L4,Sheet2!D4
+material_vs_contemporaneous_fishmeal,1,3,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,26,7,19,Sheet2!L5,Sheet2!D5
+material_vs_contemporaneous_fishmeal,1,4,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,2,18,-16,Sheet2!L6,Sheet2!D6
+material_vs_contemporaneous_fishmeal,1,1,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,8,18,-10,Sheet2!M3,Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,6,7,-1,Sheet2!M4,Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,30,8,22,Sheet2!M5,Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,17,17,0,Sheet2!M6,Sheet2!E6
+material_vs_contemporaneous_fishmeal,1,1,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,43,67,-24,Sheet2!J3;Sheet2!K3,Sheet2!B3;Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,46,21,25,Sheet2!J4;Sheet2!K4,Sheet2!B4;Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,58,22,36,Sheet2!J5;Sheet2!K5,Sheet2!B5;Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,31,27,4,Sheet2!J6;Sheet2!K6,Sheet2!B6;Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,28,60,-32,Sheet2!L3;Sheet2!M3,Sheet2!D3;Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,20,15,5,Sheet2!L4;Sheet2!M4,Sheet2!D4;Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,56,15,41,Sheet2!L5;Sheet2!M5,Sheet2!D5;Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD2,Fishmeal,19,35,-16,Sheet2!L6;Sheet2!M6,Sheet2!D6;Sheet2!E6
+material_vs_contemporaneous_fishmeal,1,1,C1,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,12,45,-33,Sheet2!N3,Sheet2!B3
+material_vs_contemporaneous_fishmeal,1,2,C1,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,6,12,-6,Sheet2!N4,Sheet2!B4
+material_vs_contemporaneous_fishmeal,1,3,C1,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,20,12,8,Sheet2!N5,Sheet2!B5
+material_vs_contemporaneous_fishmeal,1,4,C1,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,40,10,30,Sheet2!N6,Sheet2!B6
+material_vs_contemporaneous_fishmeal,1,1,C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,26,22,4,Sheet2!O3,Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,11,9,2,Sheet2!O4,Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,19,10,9,Sheet2!O5,Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,9,17,-8,Sheet2!O6,Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,9,42,-33,Sheet2!P3,Sheet2!D3
+material_vs_contemporaneous_fishmeal,1,2,C3,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,11,8,3,Sheet2!P4,Sheet2!D4
+material_vs_contemporaneous_fishmeal,1,3,C3,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,18,7,11,Sheet2!P5,Sheet2!D5
+material_vs_contemporaneous_fishmeal,1,4,C3,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,35,18,17,Sheet2!P6,Sheet2!D6
+material_vs_contemporaneous_fishmeal,1,1,C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,39,18,21,Sheet2!Q3,Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,8,7,1,Sheet2!Q4,Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,40,8,32,Sheet2!Q5,Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,12,17,-5,Sheet2!Q6,Sheet2!E6
+material_vs_contemporaneous_fishmeal,1,1,C1+C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,38,67,-29,Sheet2!N3;Sheet2!O3,Sheet2!B3;Sheet2!C3
+material_vs_contemporaneous_fishmeal,1,2,C1+C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,17,21,-4,Sheet2!N4;Sheet2!O4,Sheet2!B4;Sheet2!C4
+material_vs_contemporaneous_fishmeal,1,3,C1+C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,39,22,17,Sheet2!N5;Sheet2!O5,Sheet2!B5;Sheet2!C5
+material_vs_contemporaneous_fishmeal,1,4,C1+C2,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,49,27,22,Sheet2!N6;Sheet2!O6,Sheet2!B6;Sheet2!C6
+material_vs_contemporaneous_fishmeal,1,1,C3+C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,48,60,-12,Sheet2!P3;Sheet2!Q3,Sheet2!D3;Sheet2!E3
+material_vs_contemporaneous_fishmeal,1,2,C3+C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,19,15,4,Sheet2!P4;Sheet2!Q4,Sheet2!D4;Sheet2!E4
+material_vs_contemporaneous_fishmeal,1,3,C3+C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,58,15,43,Sheet2!P5;Sheet2!Q5,Sheet2!D5;Sheet2!E5
+material_vs_contemporaneous_fishmeal,1,4,C3+C4,Saccharomyces cerevisiae hydrolysate,Fishmeal,YFTD3,Fishmeal,47,35,12,Sheet2!P6;Sheet2!Q6,Sheet2!D6;Sheet2!E6
+material_vs_contemporaneous_fishmeal,2,1,C1,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,8,50,-42,Sheet2!F10,Sheet2!B10
+material_vs_contemporaneous_fishmeal,2,2,C1,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,10,14,-4,Sheet2!F11,Sheet2!B11
+material_vs_contemporaneous_fishmeal,2,3,C1,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,2,2,0,Sheet2!F12,Sheet2!B12
+material_vs_contemporaneous_fishmeal,2,4,C1,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,4,13,-9,Sheet2!F13,Sheet2!B13
+material_vs_contemporaneous_fishmeal,2,1,C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,12,38,-26,Sheet2!G10,Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,11,10,1,Sheet2!G11,Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,28,17,11,Sheet2!G12,Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,5,5,0,Sheet2!G13,Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,10,11,-1,Sheet2!H10,Sheet2!D10
+material_vs_contemporaneous_fishmeal,2,2,C3,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,25,7,18,Sheet2!H11,Sheet2!D11
+material_vs_contemporaneous_fishmeal,2,3,C3,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,18,17,1,Sheet2!H12,Sheet2!D12
+material_vs_contemporaneous_fishmeal,2,4,C3,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,5,6,-1,Sheet2!H13,Sheet2!D13
+material_vs_contemporaneous_fishmeal,2,1,C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,6,12,-6,Sheet2!I10,Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,18,7,11,Sheet2!I11,Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,22,12,10,Sheet2!I12,Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,4,9,-5,Sheet2!I13,Sheet2!E13
+material_vs_contemporaneous_fishmeal,2,1,C1+C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,20,88,-68,Sheet2!F10;Sheet2!G10,Sheet2!B10;Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C1+C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,21,24,-3,Sheet2!F11;Sheet2!G11,Sheet2!B11;Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C1+C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,30,19,11,Sheet2!F12;Sheet2!G12,Sheet2!B12;Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C1+C2,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,9,18,-9,Sheet2!F13;Sheet2!G13,Sheet2!B13;Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3+C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,16,23,-7,Sheet2!H10;Sheet2!I10,Sheet2!D10;Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C3+C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,43,14,29,Sheet2!H11;Sheet2!I11,Sheet2!D11;Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C3+C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,40,29,11,Sheet2!H12;Sheet2!I12,Sheet2!D12;Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C3+C4,Yarrowia lipolytica powder,Fishmeal,YFTD4,Fishmeal,9,15,-6,Sheet2!H13;Sheet2!I13,Sheet2!D13;Sheet2!E13
+material_vs_contemporaneous_fishmeal,2,1,C1,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,5,50,-45,Sheet2!J10,Sheet2!B10
+material_vs_contemporaneous_fishmeal,2,2,C1,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,27,14,13,Sheet2!J11,Sheet2!B11
+material_vs_contemporaneous_fishmeal,2,3,C1,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,38,2,36,Sheet2!J12,Sheet2!B12
+material_vs_contemporaneous_fishmeal,2,4,C1,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,8,13,-5,Sheet2!J13,Sheet2!B13
+material_vs_contemporaneous_fishmeal,2,1,C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,11,38,-27,Sheet2!K10,Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,22,10,12,Sheet2!K11,Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,16,17,-1,Sheet2!K12,Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,19,5,14,Sheet2!K13,Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,7,11,-4,Sheet2!L10,Sheet2!D10
+material_vs_contemporaneous_fishmeal,2,2,C3,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,18,7,11,Sheet2!L11,Sheet2!D11
+material_vs_contemporaneous_fishmeal,2,3,C3,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,14,17,-3,Sheet2!L12,Sheet2!D12
+material_vs_contemporaneous_fishmeal,2,4,C3,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,17,6,11,Sheet2!L13,Sheet2!D13
+material_vs_contemporaneous_fishmeal,2,1,C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,7,12,-5,Sheet2!M10,Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,27,7,20,Sheet2!M11,Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,18,12,6,Sheet2!M12,Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,14,9,5,Sheet2!M13,Sheet2!E13
+material_vs_contemporaneous_fishmeal,2,1,C1+C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,16,88,-72,Sheet2!J10;Sheet2!K10,Sheet2!B10;Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C1+C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,49,24,25,Sheet2!J11;Sheet2!K11,Sheet2!B11;Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C1+C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,54,19,35,Sheet2!J12;Sheet2!K12,Sheet2!B12;Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C1+C2,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,27,18,9,Sheet2!J13;Sheet2!K13,Sheet2!B13;Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3+C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,14,23,-9,Sheet2!L10;Sheet2!M10,Sheet2!D10;Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C3+C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,45,14,31,Sheet2!L11;Sheet2!M11,Sheet2!D11;Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C3+C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,32,29,3,Sheet2!L12;Sheet2!M12,Sheet2!D12;Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C3+C4,Saccharomyces cerevisiae powder,Fishmeal,YFTD5,Fishmeal,31,15,16,Sheet2!L13;Sheet2!M13,Sheet2!D13;Sheet2!E13
+material_vs_contemporaneous_fishmeal,2,1,C1,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,10,50,-40,Sheet2!N10,Sheet2!B10
+material_vs_contemporaneous_fishmeal,2,2,C1,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,23,14,9,Sheet2!N11,Sheet2!B11
+material_vs_contemporaneous_fishmeal,2,3,C1,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,7,2,5,Sheet2!N12,Sheet2!B12
+material_vs_contemporaneous_fishmeal,2,4,C1,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,30,13,17,Sheet2!N13,Sheet2!B13
+material_vs_contemporaneous_fishmeal,2,1,C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,11,38,-27,Sheet2!O10,Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,6,10,-4,Sheet2!O11,Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,19,17,2,Sheet2!O12,Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,18,5,13,Sheet2!O13,Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,18,11,7,Sheet2!P10,Sheet2!D10
+material_vs_contemporaneous_fishmeal,2,2,C3,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,10,7,3,Sheet2!P11,Sheet2!D11
+material_vs_contemporaneous_fishmeal,2,3,C3,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,7,17,-10,Sheet2!P12,Sheet2!D12
+material_vs_contemporaneous_fishmeal,2,4,C3,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,10,6,4,Sheet2!P13,Sheet2!D13
+material_vs_contemporaneous_fishmeal,2,1,C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,21,12,9,Sheet2!Q10,Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,12,7,5,Sheet2!Q11,Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,5,12,-7,Sheet2!Q12,Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,24,9,15,Sheet2!Q13,Sheet2!E13
+material_vs_contemporaneous_fishmeal,2,1,C1+C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,21,88,-67,Sheet2!N10;Sheet2!O10,Sheet2!B10;Sheet2!C10
+material_vs_contemporaneous_fishmeal,2,2,C1+C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,29,24,5,Sheet2!N11;Sheet2!O11,Sheet2!B11;Sheet2!C11
+material_vs_contemporaneous_fishmeal,2,3,C1+C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,26,19,7,Sheet2!N12;Sheet2!O12,Sheet2!B12;Sheet2!C12
+material_vs_contemporaneous_fishmeal,2,4,C1+C2,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,48,18,30,Sheet2!N13;Sheet2!O13,Sheet2!B13;Sheet2!C13
+material_vs_contemporaneous_fishmeal,2,1,C3+C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,39,23,16,Sheet2!P10;Sheet2!Q10,Sheet2!D10;Sheet2!E10
+material_vs_contemporaneous_fishmeal,2,2,C3+C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,22,14,8,Sheet2!P11;Sheet2!Q11,Sheet2!D11;Sheet2!E11
+material_vs_contemporaneous_fishmeal,2,3,C3+C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,12,29,-17,Sheet2!P12;Sheet2!Q12,Sheet2!D12;Sheet2!E12
+material_vs_contemporaneous_fishmeal,2,4,C3+C4,Candida utilis powder,Fishmeal,YFTD6,Fishmeal,34,15,19,Sheet2!P13;Sheet2!Q13,Sheet2!D13;Sheet2!E13
+material_vs_contemporaneous_fishmeal,3,1,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,16,28,-12,Sheet2!F17,Sheet2!B17
+material_vs_contemporaneous_fishmeal,3,2,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,20,14,6,Sheet2!F18,Sheet2!B18
+material_vs_contemporaneous_fishmeal,3,3,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,18,6,12,Sheet2!F19,Sheet2!B19
+material_vs_contemporaneous_fishmeal,3,4,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,17,3,14,Sheet2!F20,Sheet2!B20
+material_vs_contemporaneous_fishmeal,3,1,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,5,38,-33,Sheet2!G17,Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,10,4,6,Sheet2!G18,Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,25,8,17,Sheet2!G19,Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,10,7,3,Sheet2!G20,Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,16,54,-38,Sheet2!H17,Sheet2!D17
+material_vs_contemporaneous_fishmeal,3,2,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,21,4,17,Sheet2!H18,Sheet2!D18
+material_vs_contemporaneous_fishmeal,3,3,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,19,16,3,Sheet2!H19,Sheet2!D19
+material_vs_contemporaneous_fishmeal,3,4,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,2,7,-5,Sheet2!H20,Sheet2!D20
+material_vs_contemporaneous_fishmeal,3,1,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,10,23,-13,Sheet2!I17,Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,10,11,-1,Sheet2!I18,Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,9,15,-6,Sheet2!I19,Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,5,5,0,Sheet2!I20,Sheet2!E20
+material_vs_contemporaneous_fishmeal,3,1,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,21,66,-45,Sheet2!F17;Sheet2!G17,Sheet2!B17;Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,30,18,12,Sheet2!F18;Sheet2!G18,Sheet2!B18;Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,43,14,29,Sheet2!F19;Sheet2!G19,Sheet2!B19;Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,27,10,17,Sheet2!F20;Sheet2!G20,Sheet2!B20;Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,26,77,-51,Sheet2!H17;Sheet2!I17,Sheet2!D17;Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,31,15,16,Sheet2!H18;Sheet2!I18,Sheet2!D18;Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,28,31,-3,Sheet2!H19;Sheet2!I19,Sheet2!D19;Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD7,Fishmeal,7,12,-5,Sheet2!H20;Sheet2!I20,Sheet2!D20;Sheet2!E20
+material_vs_contemporaneous_fishmeal,3,1,C1,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,18,28,-10,Sheet2!J17,Sheet2!B17
+material_vs_contemporaneous_fishmeal,3,2,C1,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,7,14,-7,Sheet2!J18,Sheet2!B18
+material_vs_contemporaneous_fishmeal,3,3,C1,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,22,6,16,Sheet2!J19,Sheet2!B19
+material_vs_contemporaneous_fishmeal,3,4,C1,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,16,3,13,Sheet2!J20,Sheet2!B20
+material_vs_contemporaneous_fishmeal,3,1,C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,10,38,-28,Sheet2!K17,Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,10,4,6,Sheet2!K18,Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,19,8,11,Sheet2!K19,Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,11,7,4,Sheet2!K20,Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,5,54,-49,Sheet2!L17,Sheet2!D17
+material_vs_contemporaneous_fishmeal,3,2,C3,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,21,4,17,Sheet2!L18,Sheet2!D18
+material_vs_contemporaneous_fishmeal,3,3,C3,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,12,16,-4,Sheet2!L19,Sheet2!D19
+material_vs_contemporaneous_fishmeal,3,4,C3,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,18,7,11,Sheet2!L20,Sheet2!D20
+material_vs_contemporaneous_fishmeal,3,1,C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,7,23,-16,Sheet2!M17,Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,16,11,5,Sheet2!M18,Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,17,15,2,Sheet2!M19,Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,9,5,4,Sheet2!M20,Sheet2!E20
+material_vs_contemporaneous_fishmeal,3,1,C1+C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,28,66,-38,Sheet2!J17;Sheet2!K17,Sheet2!B17;Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C1+C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,17,18,-1,Sheet2!J18;Sheet2!K18,Sheet2!B18;Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C1+C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,41,14,27,Sheet2!J19;Sheet2!K19,Sheet2!B19;Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C1+C2,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,27,10,17,Sheet2!J20;Sheet2!K20,Sheet2!B20;Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3+C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,12,77,-65,Sheet2!L17;Sheet2!M17,Sheet2!D17;Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C3+C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,37,15,22,Sheet2!L18;Sheet2!M18,Sheet2!D18;Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C3+C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,29,31,-2,Sheet2!L19;Sheet2!M19,Sheet2!D19;Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C3+C4,Kluyveromyces marxianus hydrolysate,Fishmeal,YFTD8,Fishmeal,27,12,15,Sheet2!L20;Sheet2!M20,Sheet2!D20;Sheet2!E20
+material_vs_contemporaneous_fishmeal,3,1,C1,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,18,28,-10,Sheet2!N17,Sheet2!B17
+material_vs_contemporaneous_fishmeal,3,2,C1,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,2,14,-12,Sheet2!N18,Sheet2!B18
+material_vs_contemporaneous_fishmeal,3,3,C1,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,19,6,13,Sheet2!N19,Sheet2!B19
+material_vs_contemporaneous_fishmeal,3,4,C1,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,33,3,30,Sheet2!N20,Sheet2!B20
+material_vs_contemporaneous_fishmeal,3,1,C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,22,38,-16,Sheet2!O17,Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,8,4,4,Sheet2!O18,Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,9,8,1,Sheet2!O19,Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,7,7,0,Sheet2!O20,Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,15,54,-39,Sheet2!P17,Sheet2!D17
+material_vs_contemporaneous_fishmeal,3,2,C3,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,8,4,4,Sheet2!P18,Sheet2!D18
+material_vs_contemporaneous_fishmeal,3,3,C3,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,18,16,2,Sheet2!P19,Sheet2!D19
+material_vs_contemporaneous_fishmeal,3,4,C3,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,15,7,8,Sheet2!P20,Sheet2!D20
+material_vs_contemporaneous_fishmeal,3,1,C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,14,23,-9,Sheet2!Q17,Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,6,11,-5,Sheet2!Q18,Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,14,15,-1,Sheet2!Q19,Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,10,5,5,Sheet2!Q20,Sheet2!E20
+material_vs_contemporaneous_fishmeal,3,1,C1+C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,40,66,-26,Sheet2!N17;Sheet2!O17,Sheet2!B17;Sheet2!C17
+material_vs_contemporaneous_fishmeal,3,2,C1+C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,10,18,-8,Sheet2!N18;Sheet2!O18,Sheet2!B18;Sheet2!C18
+material_vs_contemporaneous_fishmeal,3,3,C1+C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,28,14,14,Sheet2!N19;Sheet2!O19,Sheet2!B19;Sheet2!C19
+material_vs_contemporaneous_fishmeal,3,4,C1+C2,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,40,10,30,Sheet2!N20;Sheet2!O20,Sheet2!B20;Sheet2!C20
+material_vs_contemporaneous_fishmeal,3,1,C3+C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,29,77,-48,Sheet2!P17;Sheet2!Q17,Sheet2!D17;Sheet2!E17
+material_vs_contemporaneous_fishmeal,3,2,C3+C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,14,15,-1,Sheet2!P18;Sheet2!Q18,Sheet2!D18;Sheet2!E18
+material_vs_contemporaneous_fishmeal,3,3,C3+C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,32,31,1,Sheet2!P19;Sheet2!Q19,Sheet2!D19;Sheet2!E19
+material_vs_contemporaneous_fishmeal,3,4,C3+C4,Nucleotidated Candida utilis hydrolysate,Fishmeal,YFTD9,Fishmeal,25,12,13,Sheet2!P20;Sheet2!Q20,Sheet2!D20;Sheet2!E20
+material_vs_contemporaneous_fishmeal,4,1,C1,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,4,44,-40,Sheet2!F24,Sheet2!B24
+material_vs_contemporaneous_fishmeal,4,2,C1,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,22,11,11,Sheet2!F25,Sheet2!B25
+material_vs_contemporaneous_fishmeal,4,3,C1,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,15,12,3,Sheet2!F26,Sheet2!B26
+material_vs_contemporaneous_fishmeal,4,4,C1,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,27,16,11,Sheet2!F27,Sheet2!B27
+material_vs_contemporaneous_fishmeal,4,1,C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,14,38,-24,Sheet2!G24,Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,31,6,25,Sheet2!G25,Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,33,12,21,Sheet2!G26,Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,7,12,-5,Sheet2!G27,Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,11,37,-26,Sheet2!H24,Sheet2!D24
+material_vs_contemporaneous_fishmeal,4,2,C3,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,5,11,-6,Sheet2!H25,Sheet2!D25
+material_vs_contemporaneous_fishmeal,4,3,C3,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,19,7,12,Sheet2!H26,Sheet2!D26
+material_vs_contemporaneous_fishmeal,4,4,C3,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,5,5,0,Sheet2!H27,Sheet2!D27
+material_vs_contemporaneous_fishmeal,4,1,C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,38,22,16,Sheet2!I24,Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,12,11,1,Sheet2!I25,Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,7,8,-1,Sheet2!I26,Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,5,18,-13,Sheet2!I27,Sheet2!E27
+material_vs_contemporaneous_fishmeal,4,1,C1+C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,18,82,-64,Sheet2!F24;Sheet2!G24,Sheet2!B24;Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C1+C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,53,17,36,Sheet2!F25;Sheet2!G25,Sheet2!B25;Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C1+C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,48,24,24,Sheet2!F26;Sheet2!G26,Sheet2!B26;Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C1+C2,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,34,28,6,Sheet2!F27;Sheet2!G27,Sheet2!B27;Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3+C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,49,59,-10,Sheet2!H24;Sheet2!I24,Sheet2!D24;Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C3+C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,17,22,-5,Sheet2!H25;Sheet2!I25,Sheet2!D25;Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C3+C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,26,15,11,Sheet2!H26;Sheet2!I26,Sheet2!D26;Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C3+C4,Brewer's yeast hydrolysate,Fishmeal,YFTD10,Fishmeal,10,23,-13,Sheet2!H27;Sheet2!I27,Sheet2!D27;Sheet2!E27
+material_vs_contemporaneous_fishmeal,4,1,C1,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,6,44,-38,Sheet2!J24,Sheet2!B24
+material_vs_contemporaneous_fishmeal,4,2,C1,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,16,11,5,Sheet2!J25,Sheet2!B25
+material_vs_contemporaneous_fishmeal,4,3,C1,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,48,12,36,Sheet2!J26,Sheet2!B26
+material_vs_contemporaneous_fishmeal,4,4,C1,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,10,16,-6,Sheet2!J27,Sheet2!B27
+material_vs_contemporaneous_fishmeal,4,1,C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,27,38,-11,Sheet2!K24,Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,2,6,-4,Sheet2!K25,Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,13,12,1,Sheet2!K26,Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,18,12,6,Sheet2!K27,Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,6,37,-31,Sheet2!L24,Sheet2!D24
+material_vs_contemporaneous_fishmeal,4,2,C3,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,16,11,5,Sheet2!L25,Sheet2!D25
+material_vs_contemporaneous_fishmeal,4,3,C3,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,22,7,15,Sheet2!L26,Sheet2!D26
+material_vs_contemporaneous_fishmeal,4,4,C3,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,11,5,6,Sheet2!L27,Sheet2!D27
+material_vs_contemporaneous_fishmeal,4,1,C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,4,22,-18,Sheet2!M24,Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,13,11,2,Sheet2!M25,Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,10,8,2,Sheet2!M26,Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,13,18,-5,Sheet2!M27,Sheet2!E27
+material_vs_contemporaneous_fishmeal,4,1,C1+C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,33,82,-49,Sheet2!J24;Sheet2!K24,Sheet2!B24;Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C1+C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,18,17,1,Sheet2!J25;Sheet2!K25,Sheet2!B25;Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C1+C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,61,24,37,Sheet2!J26;Sheet2!K26,Sheet2!B26;Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C1+C2,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,28,28,0,Sheet2!J27;Sheet2!K27,Sheet2!B27;Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3+C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,10,59,-49,Sheet2!L24;Sheet2!M24,Sheet2!D24;Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C3+C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,29,22,7,Sheet2!L25;Sheet2!M25,Sheet2!D25;Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C3+C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,32,15,17,Sheet2!L26;Sheet2!M26,Sheet2!D26;Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C3+C4,Kluyveromyces marxianus powder,Fishmeal,YFTD11,Fishmeal,24,23,1,Sheet2!L27;Sheet2!M27,Sheet2!D27;Sheet2!E27
+material_vs_contemporaneous_fishmeal,4,1,C1,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,5,44,-39,Sheet2!N24,Sheet2!B24
+material_vs_contemporaneous_fishmeal,4,2,C1,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,14,11,3,Sheet2!N25,Sheet2!B25
+material_vs_contemporaneous_fishmeal,4,3,C1,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,11,12,-1,Sheet2!N26,Sheet2!B26
+material_vs_contemporaneous_fishmeal,4,4,C1,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,40,16,24,Sheet2!N27,Sheet2!B27
+material_vs_contemporaneous_fishmeal,4,1,C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,2,38,-36,Sheet2!O24,Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,11,6,5,Sheet2!O25,Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,10,12,-2,Sheet2!O26,Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,28,12,16,Sheet2!O27,Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,6,37,-31,Sheet2!P24,Sheet2!D24
+material_vs_contemporaneous_fishmeal,4,2,C3,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,4,11,-7,Sheet2!P25,Sheet2!D25
+material_vs_contemporaneous_fishmeal,4,3,C3,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,14,7,7,Sheet2!P26,Sheet2!D26
+material_vs_contemporaneous_fishmeal,4,4,C3,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,22,5,17,Sheet2!P27,Sheet2!D27
+material_vs_contemporaneous_fishmeal,4,1,C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,23,22,1,Sheet2!Q24,Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,11,11,0,Sheet2!Q25,Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,9,8,1,Sheet2!Q26,Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,13,18,-5,Sheet2!Q27,Sheet2!E27
+material_vs_contemporaneous_fishmeal,4,1,C1+C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,7,82,-75,Sheet2!N24;Sheet2!O24,Sheet2!B24;Sheet2!C24
+material_vs_contemporaneous_fishmeal,4,2,C1+C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,25,17,8,Sheet2!N25;Sheet2!O25,Sheet2!B25;Sheet2!C25
+material_vs_contemporaneous_fishmeal,4,3,C1+C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,21,24,-3,Sheet2!N26;Sheet2!O26,Sheet2!B26;Sheet2!C26
+material_vs_contemporaneous_fishmeal,4,4,C1+C2,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,68,28,40,Sheet2!N27;Sheet2!O27,Sheet2!B27;Sheet2!C27
+material_vs_contemporaneous_fishmeal,4,1,C3+C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,29,59,-30,Sheet2!P24;Sheet2!Q24,Sheet2!D24;Sheet2!E24
+material_vs_contemporaneous_fishmeal,4,2,C3+C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,15,22,-7,Sheet2!P25;Sheet2!Q25,Sheet2!D25;Sheet2!E25
+material_vs_contemporaneous_fishmeal,4,3,C3+C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,23,15,8,Sheet2!P26;Sheet2!Q26,Sheet2!D26;Sheet2!E26
+material_vs_contemporaneous_fishmeal,4,4,C3+C4,Brewer's yeast powder,Fishmeal,YFTD12,Fishmeal,35,23,12,Sheet2!P27;Sheet2!Q27,Sheet2!D27;Sheet2!E27
+same_run_material_pair,1,1,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,20,12,8,Sheet2!J3,Sheet2!N3
+same_run_material_pair,1,2,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,22,6,16,Sheet2!J4,Sheet2!N4
+same_run_material_pair,1,3,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,31,20,11,Sheet2!J5,Sheet2!N5
+same_run_material_pair,1,4,C1,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,17,40,-23,Sheet2!J6,Sheet2!N6
+same_run_material_pair,1,1,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,23,26,-3,Sheet2!K3,Sheet2!O3
+same_run_material_pair,1,2,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,24,11,13,Sheet2!K4,Sheet2!O4
+same_run_material_pair,1,3,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,27,19,8,Sheet2!K5,Sheet2!O5
+same_run_material_pair,1,4,C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,14,9,5,Sheet2!K6,Sheet2!O6
+same_run_material_pair,1,1,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,20,9,11,Sheet2!L3,Sheet2!P3
+same_run_material_pair,1,2,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,14,11,3,Sheet2!L4,Sheet2!P4
+same_run_material_pair,1,3,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,26,18,8,Sheet2!L5,Sheet2!P5
+same_run_material_pair,1,4,C3,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,2,35,-33,Sheet2!L6,Sheet2!P6
+same_run_material_pair,1,1,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,8,39,-31,Sheet2!M3,Sheet2!Q3
+same_run_material_pair,1,2,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,6,8,-2,Sheet2!M4,Sheet2!Q4
+same_run_material_pair,1,3,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,30,40,-10,Sheet2!M5,Sheet2!Q5
+same_run_material_pair,1,4,C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,17,12,5,Sheet2!M6,Sheet2!Q6
+same_run_material_pair,1,1,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,43,38,5,Sheet2!J3;Sheet2!K3,Sheet2!N3;Sheet2!O3
+same_run_material_pair,1,2,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,46,17,29,Sheet2!J4;Sheet2!K4,Sheet2!N4;Sheet2!O4
+same_run_material_pair,1,3,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,58,39,19,Sheet2!J5;Sheet2!K5,Sheet2!N5;Sheet2!O5
+same_run_material_pair,1,4,C1+C2,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,31,49,-18,Sheet2!J6;Sheet2!K6,Sheet2!N6;Sheet2!O6
+same_run_material_pair,1,1,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,28,48,-20,Sheet2!L3;Sheet2!M3,Sheet2!P3;Sheet2!Q3
+same_run_material_pair,1,2,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,20,19,1,Sheet2!L4;Sheet2!M4,Sheet2!P4;Sheet2!Q4
+same_run_material_pair,1,3,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,56,58,-2,Sheet2!L5;Sheet2!M5,Sheet2!P5;Sheet2!Q5
+same_run_material_pair,1,4,C3+C4,Nucleotidated Saccharomyces cerevisiae hydrolysate,Saccharomyces cerevisiae hydrolysate,YFTD2,YFTD3,19,47,-28,Sheet2!L6;Sheet2!M6,Sheet2!P6;Sheet2!Q6
+same_run_material_pair,3,1,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,16,18,-2,Sheet2!F17,Sheet2!J17
+same_run_material_pair,3,2,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,20,7,13,Sheet2!F18,Sheet2!J18
+same_run_material_pair,3,3,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,18,22,-4,Sheet2!F19,Sheet2!J19
+same_run_material_pair,3,4,C1,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,17,16,1,Sheet2!F20,Sheet2!J20
+same_run_material_pair,3,1,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,5,10,-5,Sheet2!G17,Sheet2!K17
+same_run_material_pair,3,2,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,10,10,0,Sheet2!G18,Sheet2!K18
+same_run_material_pair,3,3,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,25,19,6,Sheet2!G19,Sheet2!K19
+same_run_material_pair,3,4,C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,10,11,-1,Sheet2!G20,Sheet2!K20
+same_run_material_pair,3,1,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,16,5,11,Sheet2!H17,Sheet2!L17
+same_run_material_pair,3,2,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,21,21,0,Sheet2!H18,Sheet2!L18
+same_run_material_pair,3,3,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,19,12,7,Sheet2!H19,Sheet2!L19
+same_run_material_pair,3,4,C3,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,2,18,-16,Sheet2!H20,Sheet2!L20
+same_run_material_pair,3,1,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,10,7,3,Sheet2!I17,Sheet2!M17
+same_run_material_pair,3,2,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,10,16,-6,Sheet2!I18,Sheet2!M18
+same_run_material_pair,3,3,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,9,17,-8,Sheet2!I19,Sheet2!M19
+same_run_material_pair,3,4,C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,5,9,-4,Sheet2!I20,Sheet2!M20
+same_run_material_pair,3,1,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,21,28,-7,Sheet2!F17;Sheet2!G17,Sheet2!J17;Sheet2!K17
+same_run_material_pair,3,2,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,30,17,13,Sheet2!F18;Sheet2!G18,Sheet2!J18;Sheet2!K18
+same_run_material_pair,3,3,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,43,41,2,Sheet2!F19;Sheet2!G19,Sheet2!J19;Sheet2!K19
+same_run_material_pair,3,4,C1+C2,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,27,27,0,Sheet2!F20;Sheet2!G20,Sheet2!J20;Sheet2!K20
+same_run_material_pair,3,1,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,26,12,14,Sheet2!H17;Sheet2!I17,Sheet2!L17;Sheet2!M17
+same_run_material_pair,3,2,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,31,37,-6,Sheet2!H18;Sheet2!I18,Sheet2!L18;Sheet2!M18
+same_run_material_pair,3,3,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,28,29,-1,Sheet2!H19;Sheet2!I19,Sheet2!L19;Sheet2!M19
+same_run_material_pair,3,4,C3+C4,Nucleotidated Kluyveromyces marxianus hydrolysate,Kluyveromyces marxianus hydrolysate,YFTD7,YFTD8,7,27,-20,Sheet2!H20;Sheet2!I20,Sheet2!L20;Sheet2!M20

@@ -1,0 +1,13 @@
+run_id,window,candidate,candidate_count,control_count
+R1,W1,Stimulus_A,20,45
+R2,W1,Stimulus_A,22,12
+R3,W1,Stimulus_A,31,12
+R4,W1,Stimulus_A,17,10
+R1,W1_W2,Stimulus_A,39,63
+R2,W1_W2,Stimulus_A,51,26
+R3,W1_W2,Stimulus_A,60,24
+R4,W1_W2,Stimulus_A,30,26
+R1,W1,Stimulus_B,16,28
+R2,W1,Stimulus_B,20,14
+R3,W1,Stimulus_B,18,6
+R4,W1,Stimulus_B,17,3

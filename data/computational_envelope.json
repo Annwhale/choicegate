@@ -1,0 +1,40 @@
+{
+  "synthetic": {
+    "largest_unfiltered_layer": {
+      "median": 16.0,
+      "maximum": 500
+    },
+    "largest_admissible_layer": {
+      "median": 10.0,
+      "maximum": 169
+    },
+    "initial_uncertain_scalars": {
+      "median": 74.0,
+      "maximum": 109
+    },
+    "largest_raw_answer_cardinality": {
+      "median": 2.0,
+      "maximum": 7
+    }
+  },
+  "annotation": {
+    "largest_unfiltered_layer": {
+      "median": 16.0,
+      "maximum": 16
+    },
+    "largest_admissible_layer": {
+      "median": 10.0,
+      "maximum": 10
+    },
+    "initial_uncertain_scalars": {
+      "median": 83.0,
+      "maximum": 83
+    },
+    "largest_raw_answer_cardinality": {
+      "median": 2.0,
+      "maximum": 2
+    }
+  },
+  "hardware": "Intel(R) Xeon(R) Gold 6242R CPU @ 3.10GHz",
+  "timing_scope": "Six sequential selections per policy, includes common scoring of all candidate answers and comparator metrics. Concurrent six-worker experiment; no human-time interpretation."
+}

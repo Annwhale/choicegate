@@ -1,0 +1,1029 @@
+{
+  "tutorial": {
+    "initial": {
+      "status": "feasible",
+      "ranges": [
+        [
+          -4.0,
+          5.0
+        ],
+        [
+          0.0,
+          7.0
+        ]
+      ],
+      "entry_contrast_range": [
+        -4.0,
+        5.0
+      ],
+      "occupancy_contrast_range": [
+        0.0,
+        7.0
+      ],
+      "entry_status": "unresolved",
+      "occupancy_status": "unresolved",
+      "certified_count": 0,
+      "path_mass": 3163617,
+      "layer_sizes": [
+        14,
+        7,
+        12,
+        11
+      ]
+    },
+    "recommended": {
+      "query": [
+        1,
+        "counts",
+        2
+      ],
+      "description": "Verify count in Control at t=2",
+      "feasible_answers": [
+        0,
+        1,
+        2
+      ],
+      "worst_ambiguity": 2,
+      "mean_ambiguity": 1.3333333333333333,
+      "worst_width": 0.4791666666666667,
+      "answer_entropy": 1.0986122886681098,
+      "path_entropy": 0.867371486503,
+      "path_mean_ambiguity": "1112663/1054539",
+      "path_mean_ambiguity_float": 1.055117923566601
+    },
+    "top_candidates": [
+      {
+        "query": [
+          1,
+          "counts",
+          2
+        ],
+        "description": "Verify count in Control at t=2",
+        "feasible_answers": [
+          0,
+          1,
+          2
+        ],
+        "worst_ambiguity": 2,
+        "mean_ambiguity": 1.3333333333333333,
+        "worst_width": 0.4791666666666667,
+        "answer_entropy": 1.0986122886681098,
+        "path_entropy": 0.867371486503,
+        "path_mean_ambiguity": "1112663/1054539",
+        "path_mean_ambiguity_float": 1.055117923566601
+      },
+      {
+        "query": [
+          -1,
+          "totals",
+          2
+        ],
+        "description": "Verify total simultaneous count across all regions at t=2",
+        "feasible_answers": [
+          2,
+          3,
+          4
+        ],
+        "worst_ambiguity": 2,
+        "mean_ambiguity": 1.3333333333333333,
+        "worst_width": 0.5208333333333334,
+        "answer_entropy": 1.0986122886681098,
+        "path_entropy": 0.843027233243,
+        "path_mean_ambiguity": "1698616/1054539",
+        "path_mean_ambiguity_float": 1.610766410725445
+      },
+      {
+        "query": [
+          0,
+          "counts",
+          0
+        ],
+        "description": "Verify count in Candidate_A at t=0",
+        "feasible_answers": [
+          1,
+          2
+        ],
+        "worst_ambiguity": 2,
+        "mean_ambiguity": 1.5,
+        "worst_width": 0.4583333333333333,
+        "answer_entropy": 0.6931471805599453,
+        "path_entropy": 0.679501365932,
+        "path_mean_ambiguity": "5006147/3163617",
+        "path_mean_ambiguity_float": 1.5824124728119744
+      }
+    ],
+    "branch_outcomes": {
+      "0": {
+        "status": "feasible",
+        "ranges": [
+          [
+            -3.0,
+            5.0
+          ],
+          [
+            2.0,
+            7.0
+          ]
+        ],
+        "entry_contrast_range": [
+          -3.0,
+          5.0
+        ],
+        "occupancy_contrast_range": [
+          2.0,
+          7.0
+        ],
+        "entry_status": "unresolved",
+        "occupancy_status": "positive",
+        "certified_count": 1,
+        "path_mass": 1559421,
+        "layer_sizes": [
+          14,
+          7,
+          7,
+          11
+        ]
+      },
+      "1": {
+        "status": "feasible",
+        "ranges": [
+          [
+            -4.0,
+            5.0
+          ],
+          [
+            1.0,
+            6.0
+          ]
+        ],
+        "entry_contrast_range": [
+          -4.0,
+          5.0
+        ],
+        "occupancy_contrast_range": [
+          1.0,
+          6.0
+        ],
+        "entry_status": "unresolved",
+        "occupancy_status": "positive",
+        "certified_count": 1,
+        "path_mass": 1429824,
+        "layer_sizes": [
+          14,
+          7,
+          4,
+          11
+        ]
+      },
+      "2": {
+        "status": "feasible",
+        "ranges": [
+          [
+            -4.0,
+            3.0
+          ],
+          [
+            0.0,
+            4.0
+          ]
+        ],
+        "entry_contrast_range": [
+          -4.0,
+          3.0
+        ],
+        "occupancy_contrast_range": [
+          0.0,
+          4.0
+        ],
+        "entry_status": "unresolved",
+        "occupancy_status": "unresolved",
+        "certified_count": 0,
+        "path_mass": 174372,
+        "layer_sizes": [
+          14,
+          7,
+          1,
+          11
+        ]
+      }
+    },
+    "elapsed_ms": 53.91
+  },
+  "benchmark": {
+    "total_cases": 184,
+    "total_archived_records": 14168,
+    "choicegate_replayed_records_verified": 7728,
+    "choicegate_replay_seconds": 109.29,
+    "shared_population_narrowing": {
+      "synthetic": {
+        "total": 96,
+        "narrowed": 52,
+        "init_cert_sep": 45,
+        "init_cert_shared": 53
+      },
+      "annotation": {
+        "total": 40,
+        "narrowed": 18,
+        "init_cert_sep": 23,
+        "init_cert_shared": 23
+      }
+    },
+    "max_admissible_layer": {
+      "synthetic": 169,
+      "annotation": 10
+    },
+    "policy_summary": {
+      "synthetic": {
+        "decision_full": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            86,
+            97,
+            109,
+            120,
+            136,
+            146
+          ],
+          "final_certified": 146,
+          "additional": 70,
+          "entries_certified": 35,
+          "occupancy_certified": 111,
+          "mean_width": 0.1336,
+          "median_selection_seconds": 0.815,
+          "vs_width_wtl": [
+            15,
+            126,
+            3
+          ]
+        },
+        "decision_no_worst": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            86,
+            97,
+            109,
+            120,
+            136,
+            146
+          ],
+          "final_certified": 146,
+          "additional": 70,
+          "entries_certified": 35,
+          "occupancy_certified": 111,
+          "mean_width": 0.1336,
+          "median_selection_seconds": 0.81,
+          "vs_width_wtl": [
+            15,
+            126,
+            3
+          ]
+        },
+        "decision_no_mean": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            80,
+            89,
+            97,
+            107,
+            122,
+            133
+          ],
+          "final_certified": 133,
+          "additional": 57,
+          "entries_certified": 34,
+          "occupancy_certified": 99,
+          "mean_width": 0.1263,
+          "median_selection_seconds": 0.817,
+          "vs_width_wtl": [
+            0,
+            144,
+            0
+          ]
+        },
+        "decision_mean_only": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            84,
+            96,
+            102,
+            111,
+            117,
+            124
+          ],
+          "final_certified": 124,
+          "additional": 48,
+          "entries_certified": 16,
+          "occupancy_certified": 108,
+          "mean_width": 0.2202,
+          "median_selection_seconds": 0.798,
+          "vs_width_wtl": [
+            12,
+            111,
+            21
+          ]
+        },
+        "endpoint_width": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            80,
+            89,
+            97,
+            107,
+            122,
+            133
+          ],
+          "final_certified": 133,
+          "additional": 57,
+          "entries_certified": 34,
+          "occupancy_certified": 99,
+          "mean_width": 0.1263,
+          "median_selection_seconds": 0.812,
+          "vs_width_wtl": [
+            0,
+            144,
+            0
+          ]
+        },
+        "chronological": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            79,
+            87,
+            92,
+            101,
+            107,
+            110
+          ],
+          "final_certified": 110,
+          "additional": 34,
+          "entries_certified": 15,
+          "occupancy_certified": 95,
+          "mean_width": 0.1973,
+          "median_selection_seconds": 0.804,
+          "vs_width_wtl": [
+            6,
+            109,
+            29
+          ]
+        },
+        "widest": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            80,
+            86,
+            96,
+            101,
+            108,
+            115
+          ],
+          "final_certified": 115,
+          "additional": 39,
+          "entries_certified": 13,
+          "occupancy_certified": 102,
+          "mean_width": 0.2119,
+          "median_selection_seconds": 0.803,
+          "vs_width_wtl": [
+            6,
+            114,
+            24
+          ]
+        },
+        "random": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            80,
+            83,
+            88,
+            91,
+            97,
+            101
+          ],
+          "final_certified": 101,
+          "additional": 25,
+          "entries_certified": 15,
+          "occupancy_certified": 86,
+          "mean_width": 0.211,
+          "median_selection_seconds": 0.814,
+          "vs_width_wtl": [
+            2,
+            108,
+            34
+          ]
+        },
+        "answer_entropy": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            81,
+            93,
+            105,
+            111,
+            124,
+            133
+          ],
+          "final_certified": 133,
+          "additional": 57,
+          "entries_certified": 32,
+          "occupancy_certified": 101,
+          "mean_width": 0.1442,
+          "median_selection_seconds": 0.813,
+          "vs_width_wtl": [
+            6,
+            132,
+            6
+          ]
+        },
+        "path_information_gain": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            79,
+            85,
+            90,
+            98,
+            107,
+            113
+          ],
+          "final_certified": 113,
+          "additional": 37,
+          "entries_certified": 22,
+          "occupancy_certified": 91,
+          "mean_width": 0.1894,
+          "median_selection_seconds": 0.807,
+          "vs_width_wtl": [
+            2,
+            120,
+            22
+          ]
+        },
+        "path_mass_decision": {
+          "cases": 144,
+          "denominator": 288,
+          "initial_certified": 76,
+          "budget_curve_0_to_6": [
+            76,
+            88,
+            99,
+            109,
+            121,
+            136,
+            144
+          ],
+          "final_certified": 144,
+          "additional": 68,
+          "entries_certified": 33,
+          "occupancy_certified": 111,
+          "mean_width": 0.1327,
+          "median_selection_seconds": 0.808,
+          "vs_width_wtl": [
+            18,
+            118,
+            8
+          ]
+        }
+      },
+      "annotation": {
+        "decision_full": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            29,
+            31,
+            33,
+            37
+          ],
+          "final_certified": 37,
+          "additional": 14,
+          "entries_certified": 5,
+          "occupancy_certified": 32,
+          "mean_width": 0.028,
+          "median_selection_seconds": 0.842,
+          "vs_width_wtl": [
+            4,
+            35,
+            1
+          ]
+        },
+        "decision_no_worst": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            29,
+            31,
+            33,
+            37
+          ],
+          "final_certified": 37,
+          "additional": 14,
+          "entries_certified": 5,
+          "occupancy_certified": 32,
+          "mean_width": 0.028,
+          "median_selection_seconds": 0.844,
+          "vs_width_wtl": [
+            4,
+            35,
+            1
+          ]
+        },
+        "decision_no_mean": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            27,
+            27,
+            28,
+            33
+          ],
+          "final_certified": 33,
+          "additional": 10,
+          "entries_certified": 3,
+          "occupancy_certified": 30,
+          "mean_width": 0.0283,
+          "median_selection_seconds": 0.84,
+          "vs_width_wtl": [
+            0,
+            40,
+            0
+          ]
+        },
+        "decision_mean_only": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            24,
+            24,
+            25,
+            26,
+            27
+          ],
+          "final_certified": 27,
+          "additional": 4,
+          "entries_certified": 2,
+          "occupancy_certified": 25,
+          "mean_width": 0.0437,
+          "median_selection_seconds": 0.847,
+          "vs_width_wtl": [
+            1,
+            32,
+            7
+          ]
+        },
+        "endpoint_width": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            27,
+            27,
+            28,
+            33
+          ],
+          "final_certified": 33,
+          "additional": 10,
+          "entries_certified": 3,
+          "occupancy_certified": 30,
+          "mean_width": 0.0283,
+          "median_selection_seconds": 0.844,
+          "vs_width_wtl": [
+            0,
+            40,
+            0
+          ]
+        },
+        "chronological": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            23,
+            23,
+            25,
+            25,
+            25,
+            26
+          ],
+          "final_certified": 26,
+          "additional": 3,
+          "entries_certified": 0,
+          "occupancy_certified": 26,
+          "mean_width": 0.0356,
+          "median_selection_seconds": 0.857,
+          "vs_width_wtl": [
+            1,
+            31,
+            8
+          ]
+        },
+        "widest": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            23,
+            24,
+            24,
+            24,
+            25,
+            25
+          ],
+          "final_certified": 25,
+          "additional": 2,
+          "entries_certified": 1,
+          "occupancy_certified": 24,
+          "mean_width": 0.044,
+          "median_selection_seconds": 0.847,
+          "vs_width_wtl": [
+            0,
+            32,
+            8
+          ]
+        },
+        "random": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            23,
+            25,
+            26,
+            26,
+            26,
+            26
+          ],
+          "final_certified": 26,
+          "additional": 3,
+          "entries_certified": 1,
+          "occupancy_certified": 25,
+          "mean_width": 0.0385,
+          "median_selection_seconds": 0.864,
+          "vs_width_wtl": [
+            0,
+            33,
+            7
+          ]
+        },
+        "answer_entropy": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            27,
+            27,
+            28,
+            33
+          ],
+          "final_certified": 33,
+          "additional": 10,
+          "entries_certified": 3,
+          "occupancy_certified": 30,
+          "mean_width": 0.0283,
+          "median_selection_seconds": 0.844,
+          "vs_width_wtl": [
+            0,
+            40,
+            0
+          ]
+        },
+        "path_information_gain": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            23,
+            23,
+            23,
+            24,
+            25,
+            25
+          ],
+          "final_certified": 25,
+          "additional": 2,
+          "entries_certified": 0,
+          "occupancy_certified": 25,
+          "mean_width": 0.0388,
+          "median_selection_seconds": 0.867,
+          "vs_width_wtl": [
+            0,
+            32,
+            8
+          ]
+        },
+        "path_mass_decision": {
+          "cases": 40,
+          "denominator": 80,
+          "initial_certified": 23,
+          "budget_curve_0_to_6": [
+            23,
+            24,
+            27,
+            29,
+            31,
+            33,
+            38
+          ],
+          "final_certified": 38,
+          "additional": 15,
+          "entries_certified": 6,
+          "occupancy_certified": 32,
+          "mean_width": 0.0281,
+          "median_selection_seconds": 0.842,
+          "vs_width_wtl": [
+            4,
+            36,
+            0
+          ]
+        }
+      }
+    },
+    "by_source": {
+      "synthetic": {
+        "four_region_asymmetric": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 5,
+          "endpoint_width": 14,
+          "decision_full": 18,
+          "path_mass_decision": 18
+        },
+        "four_region_long": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 15,
+          "endpoint_width": 18,
+          "decision_full": 19,
+          "path_mass_decision": 19
+        },
+        "four_region_quantized": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 17,
+          "endpoint_width": 22,
+          "decision_full": 24,
+          "path_mass_decision": 23
+        },
+        "four_region_variable_time": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 16,
+          "endpoint_width": 19,
+          "decision_full": 22,
+          "path_mass_decision": 20
+        },
+        "two_region_asymmetric": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 4,
+          "endpoint_width": 18,
+          "decision_full": 20,
+          "path_mass_decision": 20
+        },
+        "two_region_quantized": {
+          "cases": 24,
+          "denominator": 48,
+          "initial": 19,
+          "endpoint_width": 42,
+          "decision_full": 43,
+          "path_mass_decision": 44
+        }
+      },
+      "annotation": {
+        "Koi_5652_952_540": {
+          "cases": 8,
+          "denominator": 16,
+          "initial": 3,
+          "endpoint_width": 4,
+          "decision_full": 7,
+          "path_mass_decision": 7
+        },
+        "Pigeons_29033_960_540_300f": {
+          "cases": 8,
+          "denominator": 16,
+          "initial": 6,
+          "endpoint_width": 8,
+          "decision_full": 10,
+          "path_mass_decision": 10
+        },
+        "Pigeons_4927_960_540_600f": {
+          "cases": 8,
+          "denominator": 16,
+          "initial": 5,
+          "endpoint_width": 7,
+          "decision_full": 6,
+          "path_mass_decision": 7
+        },
+        "Pigeons_8234_1280_720": {
+          "cases": 8,
+          "denominator": 16,
+          "initial": 4,
+          "endpoint_width": 8,
+          "decision_full": 8,
+          "path_mass_decision": 8
+        },
+        "Pigs_49651_960_540_500f": {
+          "cases": 8,
+          "denominator": 16,
+          "initial": 5,
+          "endpoint_width": 6,
+          "decision_full": 6,
+          "path_mass_decision": 6
+        }
+      }
+    }
+  },
+  "empirical_audit": {
+    "total_paired_rows": 336,
+    "c1_omission_certificates": {
+      "Brewer's yeast hydrolysate": "unresolved",
+      "Brewer's yeast powder": "unresolved",
+      "Candida utilis powder": "unresolved",
+      "Kluyveromyces marxianus hydrolysate": "unresolved",
+      "Kluyveromyces marxianus powder": "unresolved",
+      "Nucleotidated Candida utilis hydrolysate": "unresolved",
+      "Nucleotidated Kluyveromyces marxianus hydrolysate": "positive",
+      "Nucleotidated Saccharomyces cerevisiae hydrolysate": "unresolved",
+      "Nucleotidated brewer's yeast hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae powder": "unresolved",
+      "Yarrowia lipolytica powder": "negative"
+    },
+    "c1_c2_omission_certificates": {
+      "Brewer's yeast hydrolysate": "unresolved",
+      "Brewer's yeast powder": "unresolved",
+      "Candida utilis powder": "unresolved",
+      "Kluyveromyces marxianus hydrolysate": "unresolved",
+      "Kluyveromyces marxianus powder": "unresolved",
+      "Nucleotidated Candida utilis hydrolysate": "unresolved",
+      "Nucleotidated Kluyveromyces marxianus hydrolysate": "unresolved",
+      "Nucleotidated Saccharomyces cerevisiae hydrolysate": "positive",
+      "Nucleotidated brewer's yeast hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae powder": "unresolved",
+      "Yarrowia lipolytica powder": "negative"
+    },
+    "cross_c1_to_c4_certificates": {
+      "Brewer's yeast hydrolysate": "unresolved",
+      "Brewer's yeast powder": "unresolved",
+      "Candida utilis powder": "unresolved",
+      "Kluyveromyces marxianus hydrolysate": "unresolved",
+      "Kluyveromyces marxianus powder": "unresolved",
+      "Nucleotidated Candida utilis hydrolysate": "unresolved",
+      "Nucleotidated Kluyveromyces marxianus hydrolysate": "unresolved",
+      "Nucleotidated Saccharomyces cerevisiae hydrolysate": "unresolved",
+      "Nucleotidated brewer's yeast hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae hydrolysate": "unresolved",
+      "Saccharomyces cerevisiae powder": "unresolved",
+      "Yarrowia lipolytica powder": "unresolved"
+    },
+    "direct_pair_summaries": [
+      {
+        "candidate": "Nucleotidated Kluyveromyces marxianus hydrolysate vs Kluyveromyces marxianus hydrolysate",
+        "window": "C1",
+        "run_differences": [
+          -2.0,
+          13.0,
+          -4.0,
+          1.0
+        ],
+        "mean_difference": 2.0,
+        "above_equal_below": [
+          2,
+          0,
+          2
+        ],
+        "leave_one_out_means": [
+          3.3333333333333335,
+          -1.6666666666666667,
+          4.0,
+          2.3333333333333335
+        ],
+        "full_sign": "positive",
+        "omission_certificate": "unresolved"
+      },
+      {
+        "candidate": "Nucleotidated Kluyveromyces marxianus hydrolysate vs Kluyveromyces marxianus hydrolysate",
+        "window": "C1+C2",
+        "run_differences": [
+          -7.0,
+          13.0,
+          2.0,
+          0.0
+        ],
+        "mean_difference": 2.0,
+        "above_equal_below": [
+          2,
+          1,
+          1
+        ],
+        "leave_one_out_means": [
+          5.0,
+          -1.6666666666666667,
+          2.0,
+          2.6666666666666665
+        ],
+        "full_sign": "positive",
+        "omission_certificate": "unresolved"
+      },
+      {
+        "candidate": "Nucleotidated Saccharomyces cerevisiae hydrolysate vs Saccharomyces cerevisiae hydrolysate",
+        "window": "C1",
+        "run_differences": [
+          8.0,
+          16.0,
+          11.0,
+          -23.0
+        ],
+        "mean_difference": 3.0,
+        "above_equal_below": [
+          3,
+          0,
+          1
+        ],
+        "leave_one_out_means": [
+          1.3333333333333333,
+          -1.3333333333333333,
+          0.3333333333333333,
+          11.666666666666666
+        ],
+        "full_sign": "positive",
+        "omission_certificate": "unresolved"
+      },
+      {
+        "candidate": "Nucleotidated Saccharomyces cerevisiae hydrolysate vs Saccharomyces cerevisiae hydrolysate",
+        "window": "C1+C2",
+        "run_differences": [
+          5.0,
+          29.0,
+          19.0,
+          -18.0
+        ],
+        "mean_difference": 8.75,
+        "above_equal_below": [
+          3,
+          0,
+          1
+        ],
+        "leave_one_out_means": [
+          10.0,
+          2.0,
+          5.333333333333333,
+          17.666666666666668
+        ],
+        "full_sign": "positive",
+        "omission_certificate": "positive"
+      }
+    ]
+  }
+}

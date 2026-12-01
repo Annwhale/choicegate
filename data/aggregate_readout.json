@@ -1,0 +1,28 @@
+{
+  "synthetic": {
+    "chronological": 110,
+    "widest": 115,
+    "random": 101,
+    "endpoint_width": 133,
+    "decision_full": 146,
+    "decision_no_worst": 146,
+    "decision_no_mean": 133,
+    "decision_mean_only": 124,
+    "answer_entropy": 133,
+    "path_information_gain": 113,
+    "path_mass_decision": 144
+  },
+  "annotation": {
+    "chronological": 26,
+    "widest": 25,
+    "random": 26,
+    "endpoint_width": 33,
+    "decision_full": 37,
+    "decision_no_worst": 37,
+    "decision_no_mean": 33,
+    "decision_mean_only": 27,
+    "answer_entropy": 33,
+    "path_information_gain": 25,
+    "path_mass_decision": 38
+  }
+}
