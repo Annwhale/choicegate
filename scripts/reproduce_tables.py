@@ -258,7 +258,7 @@ def main() -> None:
         "benchmark": verify_benchmark_and_shared_narrowing(),
         "empirical_audit": verify_empirical_carp_audit(),
     }
-    out_path = DATA / "verified_brm_numbers.json"
+    out_path = DATA / "verified_numbers.json"
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Wrote", out_path)
     print(json.dumps({

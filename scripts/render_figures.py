@@ -952,7 +952,7 @@ def render_fig6_video_contours_and_gaps() -> None:
 
 def main() -> None:
     sim_bench = json.loads((DATA / "SIMULATED_benchmark.json").read_text())
-    verified = json.loads((DATA / "verified_brm_numbers.json").read_text())
+    verified = json.loads((DATA / "verified_numbers.json").read_text())
     full_occ = json.loads((DATA / "full_duration_occupancy.json").read_text())
 
     render_fig1_apparatus_and_workflow()
@@ -961,7 +961,7 @@ def main() -> None:
     render_fig4_tutorial_and_replay(verified, full_occ)
     render_fig5_empirical_record_atlas()
     render_fig6_video_contours_and_gaps()
-    print("All 6 BRM publication figures rendered cleanly.")
+    print("All 6 publication figures rendered cleanly.")
 
 
 if __name__ == "__main__":
