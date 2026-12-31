@@ -2,6 +2,27 @@
 
 # choicegate
 
+## V5 series replication update (5.2)
+
+This update adds analysis scripts. The solver remains at 1.0.0. The original release tag v1.0.0 and the pre-update tree at ac50cdd114596a77cf2420b95635a9094a80759f remain available.
+
+Use Python 3.12 and the installation below. Run in a working copy from the repository root. Results are regenerated locally and can overwrite earlier outputs.
+
+```bash
+python scripts/audit.py
+python scripts/normalized.py
+python scripts/weighted.py
+python scripts/sensitivity.py
+python scripts/check_sensitivity.py
+python scripts/plot_sensitivity.py
+```
+
+The first three commands use the existing frozen cases and camera predictions. Normalized time weighting resolves 124 constructed and 25 annotation directions at budget six. The last three commands replay the May 18 audit, verify integer witnesses against the public inputs and data/v5_expected.json, and plot the sensitivity results. Of 17 unchecked counts, four and eight can invalidate the sign under one- and two-fish perturbations, respectively. Coordinates are zero-based (region, sample). Times are nominal seconds and occupancy contrasts are in fish-seconds.
+
+Optional cross-date analyses require a separate data/sensitivity_inputs.json, absent from this public release. Its fields are human (per-camera elapsed seconds, reference count and three detector counts), runs (camera, timestamp span, overlap flag, grid span and two bounds), paired (weights and two interval arrays per day), slots (nominal and observed counts) and may16_pairs. Without it, only the May 18 sensitivity analysis runs. No raw footage, training pipeline, or new photographs are distributed by this update.
+
+For citation, identify the choicegate contributors, this repository, the V5.2 analysis update, the exact commit returned by git rev-parse HEAD and the input paths used. Cite the source annotations separately [Kuncheva et al., Zenodo](https://doi.org/10.5281/zenodo.7322821). The MIT license in choicegate/LICENSE covers software. Data and images retain their respective rights. This Git repository has no archival DOI assigned by this update.
+
 FFRC · Freshwater Fisheries Research Center · 淡水渔业研究中心
 
 ## 中文
