@@ -146,7 +146,7 @@ def render_fig1_apparatus_and_workflow() -> None:
     # Panel a: Blender 3D exploded four-choice apparatus
     ax_a = fig.add_axes([0.02, 0.44, 0.56, 0.52])
     arr_3d = _crop_white(Image.open(DATA / "assets" / "apparatus_exploded.png"), pad=28)
-    ax_a.imshow(arr_3d)
+    ax_a.imshow(arr_3d, interpolation="none")
     ax_a.axis("off")
     ax_a.text(0.0, 1.04, "a  Four-choice apparatus", fontsize=9.6, fontweight="bold",
               color=INK, transform=ax_a.transAxes, va="top", ha="left")
@@ -169,7 +169,7 @@ def render_fig1_apparatus_and_workflow() -> None:
     # Panel b: Unretouched overhead channel frame
     ax_b = fig.add_axes([0.62, 0.72, 0.36, 0.22])
     ch_img = np.asarray(Image.open(DATA / "assets" / "assets" / "channel_frame.png"))
-    ax_b.imshow(ch_img)
+    ax_b.imshow(ch_img, interpolation="none")
     ax_b.set_xticks([])
     ax_b.set_yticks([])
     for sp in ax_b.spines.values():
@@ -181,9 +181,9 @@ def render_fig1_apparatus_and_workflow() -> None:
               color=INK, transform=ax_b.transAxes, va="top", ha="left")
 
     # Panel c: Real overhead dye dispersion verification
-    ax_c = fig.add_axes([0.62, 0.44, 0.36, 0.235])
+    ax_c = fig.add_axes([0.62, 0.44, 0.36, 0.225])
     dye_img = np.asarray(Image.open(DATA / "assets" / "assets" / "dye_dispersion.jpeg"))
-    ax_c.imshow(dye_img)
+    ax_c.imshow(dye_img, interpolation="none")
     ax_c.set_xticks([])
     ax_c.set_yticks([])
     for sp in ax_c.spines.values():
@@ -857,7 +857,11 @@ def render_fig6_video_contours_and_gaps() -> None:
         bg = np.asarray(Image.open(va / f"background_camera{cam}.jpg"))
         for j, kind in enumerate(("Manual", "Model")):
             ax = fig.add_subplot(gs_top[row, j])
-            ax.imshow(bg)
+            # Keep the native ROI pixels registered to the full-frame coordinates.
+            pos = ax.get_position()
+            ax.set_position([pos.x0, pos.y0 + pos.height * .06, pos.width, pos.height * .88])
+            ax.imshow(bg[120:540, 310:670], extent=(309.5, 669.5, 539.5, 119.5),
+                      interpolation="none")
             ax.contourf(X, Y, surfaces[(cam, kind)], levels=np.linspace(0.005 * vmax, vmax, 64),
                         norm=norm, cmap="magma", alpha=0.76, antialiased=True)
             ax.contour(X, Y, surfaces[(cam, kind)], levels=[vmax * f for f in (0.2, 0.4, 0.6, 0.8)],
@@ -889,6 +893,7 @@ def render_fig6_video_contours_and_gaps() -> None:
 
     cax = fig.add_axes([0.11, 0.430, 0.46, 0.013])
     cb = fig.colorbar(mpl.cm.ScalarMappable(norm=norm, cmap="magma"), cax=cax, orientation="horizontal")
+    cb.solids.set_rasterized(False)
     cb.set_ticks([0.0, 0.01, 0.03, 0.05, 0.075])
     cb.set_label("Mean centres per 400 px² (24 blinded frames)", fontsize=8.0, labelpad=2)
     cb.ax.tick_params(labelsize=7.8)

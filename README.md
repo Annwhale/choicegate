@@ -2,6 +2,16 @@
 
 # choicegate
 
+## Native-resolution PDF export / 原始分辨率 PDF 导出
+
+This is a plotting update to choicegate 1.0.0 with the V5.2 analysis scripts. The earlier snapshot at [086ddd47](https://github.com/Annwhale/choicegate/tree/086ddd47c16b6aa753f0d02cd50ea45c22c35b3b) uses the previous image export settings. The solver and the input data are unchanged.
+
+Install the plot dependencies as shown below. From the repository root, run `python scripts/render_figures.py` and use the PDFs in `manuscript/figures/`. All required images are already in this repository. The PDF backend embeds the source pixels and keeps the labels, contours and color scale as vectors. PNG previews are rasterized at 300 dpi.
+
+Figure 1 uses a 2400 × 1900 rendering, a 1920 × 1080 frame and a 644 × 483 photograph. Figure 6 uses a 360 × 420 crop from each 960 × 540 background, with columns [310, 670) and rows [120, 540). At 300 dpi the small photograph can span at most 54.5 mm and each crop 30.48 mm. Preserve the panel sizes. Enlarging the image or raising the PNG output dpi cannot recover finer detail. Check actual PDF placement with `pdfimages -list` after scaling. Fonts and vector rendering can vary across systems.
+
+本次仅更新绘图脚本和说明。安装下方绘图依赖后，在仓库根目录运行 `python scripts/render_figures.py`，使用 `manuscript/figures/` 下的 PDF。所需图像已包含在仓库内。图 1 的染色照片和图 6 的相机裁片按原始像素嵌入，文字、等值线和色条保留矢量。要保持至少 300 dpi，照片宽度应不超过 54.5 毫米，每幅相机裁片宽度应不超过 30.48 毫米。改变预览图的输出分辨率无法补回源图细节。
+
 ## V5 series replication update (5.2)
 
 This update adds analysis scripts. The solver remains at 1.0.0. The original release tag v1.0.0 and the pre-update tree at ac50cdd114596a77cf2420b95635a9094a80759f remain available.
@@ -27,13 +37,13 @@ FFRC · Freshwater Fisheries Research Center · 淡水渔业研究中心
 
 ## 中文
 
-`choicegate`（v1.0.0，MIT 开源）是面向多区域行为选择实验（如 Y 迷宫、偏爱测试场、多通道视频实验）的精确区间推理与决策导向主动人工复核 Python 工具包。配套论文：*choicegate: Decision-Aware Exact Inference and Active Review for Multi-Region Behavioral Choice Assays*。
+`choicegate`（v1.0.0，MIT 开源）是面向多区域行为选择实验（如 Y 迷宫、偏爱测试场、多通道视频实验）的精确区间推理与决策导向主动人工复核 Python 工具包。
 
 本仓库包含完整可安装的 `choicegate` 软件包、20 项单元测试（含 260 组穷举验证）、四通道教程、184 例基准与 2,880 例压力测试数据、256 格实证记录与 24 帧盲标录像数据，以及表格与图表一键复现脚本。
 
 ## English
 
-`choicegate` (v1.0.0, MIT license) is an installable Python package and CLI for exact multiregion contrast inference ($\Delta E$, $\Delta O$), decision-aware active human review, and within-run paired trial auditing in multi-region behavioral choice assays. Companion repository for *choicegate: Decision-Aware Exact Inference and Active Review for Multi-Region Behavioral Choice Assays*.
+`choicegate` (v1.0.0, MIT license) is an installable Python package and CLI for exact multiregion contrast inference ($\Delta E$, $\Delta O$), decision-aware active human review, and within-run paired trial auditing in multi-region behavioral choice assays.
 
 The repository bundles the installable `choicegate` package (`numpy` as sole runtime dependency), 20 verification tests (including 260 exhaustive brute-force checks), a worked four-choice tutorial, all frozen benchmark and stress-test datasets (184 benchmark cases, 2,880 stress cases), the empirical four-choice assay and 24-frame video calibration records, and reproduction scripts.
 
